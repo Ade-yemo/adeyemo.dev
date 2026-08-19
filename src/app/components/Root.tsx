@@ -106,7 +106,7 @@ export default function Root() {
             className="hover-accent text-4xl transition-colors"
             style={{ color: "var(--pg-muted)", letterSpacing: "-0.02em" }}
           >
-            Home ↩
+            Home
           </Link>
           {navLinks.map((link) => (
             <Link
